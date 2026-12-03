@@ -35,4 +35,3 @@ Identify key revenue drivers and evaluate how seasonality, product pricing tiers
 ecommerce-sales-analysis/
 ├── README.md                          # Project summary, methodology, key findings & recommendations
 └── ecommerce_sales_analysis.ipynb     # Full BigQuery SQL query, Python EDA, Plotly charts & statistical tests               # Project summary, methodology, key findings & recommendations
-└── ecommerce_sales_analysis.ipynb     # Full BigQuery SQL query, Python EDA, Plotly charts & statistical tests
