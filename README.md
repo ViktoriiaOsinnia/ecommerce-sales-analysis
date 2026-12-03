@@ -2,7 +2,7 @@
 
 End-to-end sales analytics project evaluating revenue KPIs, time dynamics, product categories, traffic channels, devices, and user behavior for an online furniture store over an 87-day period (**1 Nov 2020 – 26 Jan 2021**)[cite: 2].
 
-🔗 **Links:** [Google Colab Notebook](https://colab.research.google.com/drive/1VsBGucb9vMoYN0Bk1f0J_ezqXt_HaLHo) • [Tableau Public](https://public.tableau.com/app/profile/viktoriia.osinnia/vizzes](https://public.tableau.com:9443/views/E-commerceSalesAnalysis_17919139398350/E-commercesales?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+🔗 **Links:** [Google Colab Notebook](https://colab.research.google.com/drive/1VsBGucb9vMoYN0Bk1f0J_ezqXt_HaLHo) • [Tableau Public](https://public.tableau.com:9443/views/E-commerceSalesAnalysis_17919139398350/E-commercesales?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
